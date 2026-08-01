@@ -109,7 +109,10 @@
     "migrate:shared-link-permissions:batch": "node config/migrate-shared-link-permissions.js --batch-size=50",
     "migrate:orphaned-agent-files:dry-run": "node config/migrate-orphaned-agent-files.js --dry-run",
     "migrate:orphaned-agent-files": "node config/migrate-orphaned-agent-files.js",
-    "migrate:orphaned-agent-files:batch": "node config/migrate-orphaned-agent-files.js --batch-size=50"
+    "migrate:orphaned-agent-files:batch": "node config/migrate-orphaned-agent-files.js --batch-size=50",
+    "database-querier": "cd ./database-querier; npm install; npm run start &",
+    "mcp-server-chart": "cd ./mcp-server-chart; npm install; npm run start &",
+    "mcp-servers": "npm run database-querier && npm run mcp-server-chart"
   },
   "repository": {
     "type": "git",
@@ -198,5 +201,9 @@
       "admin/",
       "packages/"
     ]
+  },
+  "dependencies": {
+    "database-lookup-protocol": "^1.1.8",
+    "pg": "^8.22.0"
   }
 }

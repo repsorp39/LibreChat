@@ -1,0 +1,17 @@
+{
+  "name": "mcp-server-chart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx mcp-server-chart --transport streamable"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@antv/mcp-server-chart": "^0.9.10"
+  }
+}
